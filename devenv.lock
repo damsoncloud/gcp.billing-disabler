@@ -21,17 +21,17 @@
       "flake": false,
       "locked": {
         "dir": "devenvbase",
-        "lastModified": 1796301895,
-        "narHash": "sha256-uTsjOIIyqjSV2DQ268Ozx12L+pQdTuvon63opXAyLSY=",
+        "lastModified": 1796319200,
+        "narHash": "sha256-66Ufa6MpU3y/T/mTBYxaklesN7dRbpmY+Y+kDoQnpEg=",
         "owner": "damsoncloud",
         "repo": "dcp.sdlc",
-        "rev": "baeabf4398322fe0aaca9f8db00fe40674c2661a",
+        "rev": "37f1d060a935b899c0068f8c376759ddd56563f3",
         "type": "github"
       },
       "original": {
         "dir": "devenvbase",
         "owner": "damsoncloud",
-        "ref": "v2.4.0",
+        "ref": "v2.5.0",
         "repo": "dcp.sdlc",
         "type": "github"
       }
