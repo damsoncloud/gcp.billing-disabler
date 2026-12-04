@@ -13,7 +13,9 @@ permissions:
 
 jobs:
   container-image:
-    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-ci.yaml@v2.5.0
+    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-ci.yaml@v2.6.2
+    with:
+      cache_nix_store: true
 
   ci:
     if: always()
