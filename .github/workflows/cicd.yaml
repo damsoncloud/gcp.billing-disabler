@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   container-image:
-    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-ci.yaml@v2.6.2
+    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-ci.yaml@v2.8.0
     with:
       cache_nix_store: true
 
