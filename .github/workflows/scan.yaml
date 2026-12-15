@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   scan:
-    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-scan.yaml@v2.9.0
+    uses: damsoncloud/dcp.sdlc/.github/workflows/container-image-scan.yaml@v2.11.0
     with:
       cache_nix_store: true
