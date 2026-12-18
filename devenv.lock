@@ -3,11 +3,11 @@
     "devenv": {
       "locked": {
         "dir": "src/modules",
-        "lastModified": 1797288387,
-        "narHash": "sha256-/U6k3aKVBb4/ah7Hb0+jHLcFK/TQkQV45ccP/P0Gxi4=",
+        "lastModified": 1797333141,
+        "narHash": "sha256-0UJgt45sTL4YtV1fVtX/91pT3+3LE3G5ZGzx4BvfAK0=",
         "owner": "cachix",
         "repo": "devenv",
-        "rev": "f3e5d2103b6fb9334969f87dcb36c9b475bcf49e",
+        "rev": "e3f2634a300e0a638d8968863d83aa17b8b0d97a",
         "type": "github"
       },
       "original": {
@@ -21,17 +21,17 @@
       "flake": false,
       "locked": {
         "dir": "devenvbase",
-        "lastModified": 1797330693,
-        "narHash": "sha256-zZFg79o2xJSQ/JtarJrDdm3GtfxoofnsYOP+DcuJOec=",
+        "lastModified": 1797599518,
+        "narHash": "sha256-0iaYX5AmmzGap2aUsYBJrdfhZPJa7go4MI2MHDRUu5A=",
         "owner": "damsoncloud",
         "repo": "dcp.sdlc",
-        "rev": "a50e4c89feb600655ece92ff0db89ec8622fbf2f",
+        "rev": "5271b2443d9321a6c74f04ad3a7992b878e9ee59",
         "type": "github"
       },
       "original": {
         "dir": "devenvbase",
         "owner": "damsoncloud",
-        "ref": "v2.11.0",
+        "ref": "v2.14.0",
         "repo": "dcp.sdlc",
         "type": "github"
       }
@@ -114,11 +114,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796771619,
-        "narHash": "sha256-7YHOqIuRL4HKSvp6lGntI7DoBIBDVyD3bSUjV2Sseg4=",
+        "lastModified": 1797511581,
+        "narHash": "sha256-qyJ6WBRvMLGUQszrnNlJY0yZ74WVB91mXlbwrlgk3Bc=",
         "owner": "cachix",
         "repo": "nixpkgs-python",
-        "rev": "45f7931c711da3d1152ca975dc3258de13ca4948",
+        "rev": "dde364e3951d3ed35db9674dec1035171a5bedc2",
         "type": "github"
       },
       "original": {
